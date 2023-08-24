@@ -16,3 +16,5 @@ Interface Amigável: Desenvolver uma interface intuitiva e responsiva, que possa
 
 Ao final do projeto, espera-se que os alunos tenham desenvolvido um sistema robusto e adaptável, que atenda às necessidades específicas do mercado de autopeças e que possa ser utilizado como referência para futuras implementações no setor.
 
+# EM CONTRUÇÃO
+
